@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Guess the Secret</h1>
+        <p class="subtitle" id="range-text">Pick a number between 1 and 100</p>
+
+        <div class="input-group">
+            <input type="number" id="user-guess" placeholder="Enter your guess">
+        </div>
+
+        <button class="btn btn-submit" id="submit-btn">Submit Guess</button>
+        <button class="btn btn-reset" id="reset-btn">Play Again</button>
+
+        <div class="message msg-neutral" id="feedback-message">Good Luck! May the odds be in your favor.</div>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="index.js"></script>
+</body>
+</html>
